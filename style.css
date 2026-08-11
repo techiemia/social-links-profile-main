@@ -1,0 +1,127 @@
+body{
+    width:100%;
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 8%);
+    font-family: 'Inter', sans-serif;
+    color:hsl(0,0%,100%);
+    margin:0;
+}
+
+.container{
+    width:90vw;
+    max-width:720px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    place-items: center;
+    gap:2rem;
+    padding-block-start: 5rem;
+    padding-block-end: 5rem;
+}
+
+.card{
+    width:100%;
+    max-width:275px;
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(0,0%,12%);
+    border-radius: 1rem;
+    justify-content: center;
+    align-items: center;
+    padding:1.5rem;
+       
+}
+
+.card img{
+    border-radius:50%;
+    height:4.5rem;
+    width:4.5rem;
+    object-fit: cover;
+    margin-block-end: 1rem;
+}
+.name{
+    font-weight:600;
+    font-size: 1.25rem;
+    margin-block: 0.5rem;
+}
+
+.location{
+    color: hsl(75,94%,57%);
+    margin-block-start: 0.15rem;
+    text-align: center;
+    font-weight:600;
+}
+
+.description{
+    font-size: 0.7rem;
+    font-weight:400;
+    color: hsl(0,0%,75%);
+    text-align:center;
+    margin-block-start: 0.5rem;
+}
+
+.github{
+    border-radius:0.3125rem;
+    background-color:hsl(0,0%,20%);
+    text-align: center;
+    width:14rem;
+    padding:0.65rem;
+    font-size:0.7rem;
+    font-weight:700;
+}
+
+.frontend-mentor{
+    border-radius: 0.3125rem;
+    background-color:hsl(0,0%,20%);
+    text-align: center;
+    width:14rem;
+    padding:0.65rem;
+    font-size:0.7rem;
+    font-weight:700;
+}
+
+.linkedin{
+    border-radius: 0.3125rem;
+    background-color:hsl(0,0%,20%);
+    text-align: center;
+    width:14rem;
+    padding:0.65rem;
+    font-size:0.7rem;
+    font-weight:700;
+}
+
+.twitter{
+    border-radius:0.3125rem;
+    background-color:hsl(0,0%,20%);
+    text-align: center;
+    width:14rem;
+    padding:0.65rem;
+    font-size:0.7rem;
+    font-weight:700;
+}
+
+.instagram{
+    border-radius:0.3125rem;
+    background-color:hsl(0,0%,20%);
+    text-align: center;
+    width:14rem;
+    padding:0.65rem;
+    font-size:0.7rem;
+    font-weight:700;
+}
+
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+@media (max-width: 350px) {
+  .container {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+}
